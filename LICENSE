@@ -1,8 +1,14 @@
 This repository aggregates content under several licenses. Per-pack:
 
-- default/            (c) The Prototype. Free to use within theprototype.app.
-                      The Svelte rune model references the Svelte logo
-                      (https://github.com/sveltejs/branding); no endorsement implied.
+- default/            Per model (default/attribution.html):
+                      SvelteRune: (c) theprototype, CC BY 4.0
+                      (https://creativecommons.org/licenses/by/4.0/). It references the
+                      Svelte logo (https://github.com/sveltejs/branding); no endorsement implied.
+                      ThePrototypeLogo: the theprototype logo, a trademark. All rights
+                      reserved: it is not under CC BY 4.0 or any other licence in this
+                      repository (https://github.com/theprototype-app/core/blob/main/TRADEMARKS.md).
+                      Duck: (c) 2006 Sony, SCEA Shared Source License 1.0, from the Khronos
+                      glTF sample models; see default/Duck/LICENSE.md.
 - cube_diorama/       Blender Studio, CC0 1.0 (public domain dedication).
                       https://www.blender.org/download/demo-files/
 - khronos-sample-assets/
