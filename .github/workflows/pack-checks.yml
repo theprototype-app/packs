@@ -42,7 +42,7 @@ jobs:
           node --test tools/kit-build/test/*.test.mjs tools/lod/test/*.test.mjs \
             tools/architecture-kit/test/*.test.mjs tools/scifi-kit/test/*.test.mjs \
             tools/town-kit/test/*.test.mjs tools/anim/test/*.test.mjs interior-kit/_src/test/*.test.mjs \
-            tools/licence-lint/test/*.test.mjs
+            tools/licence-lint/test/*.test.mjs tools/motion-kit/test/*.test.mjs
           (cd tools/meshy && npm test)
 
       - name: licence lint (every file of a pack with licences.json — CC0 only, read from the files themselves)

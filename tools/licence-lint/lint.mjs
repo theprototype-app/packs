@@ -19,7 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { readGlb } from '../motion-kit/glbjson.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const OWN = new Set(['licences.json', 'default.json', 'clips.json', 'attribution.html', 'kit.md']);
+const OWN = new Set(['licences.json', 'default.json', 'clips.json', 'previews.json', 'attribution.html', 'kit.md']);
 const ALLOWED = ['CC0-1.0'];
 
 /** @param {string} dir @returns {string[]} */
